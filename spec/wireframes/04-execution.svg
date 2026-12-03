@@ -86,7 +86,6 @@
 <text x="1160" y="267" text-anchor="middle">תמונות (2)</text>
 <text x="980" y="267" text-anchor="middle">אנשי קשר (3)</text>
 <text x="800" y="267" text-anchor="middle">היסטוריה</text>
-<text x="500" y="267" text-anchor="end" class="sm">התמונות הן אוסף יחיד לאורך כל חיי הקריאה</text>
     <rect x="480" y="287" width="1000" height="330" class="panel"/>
 <text x="1450" y="320" text-anchor="start" class="h2">פרטי הקריאה · ניתנים לעריכה בכל שלב שאינו סגור</text>
 <text x="1450" y="345" text-anchor="start" class="lbl">סוג קריאת שירות  ✎</text>
@@ -104,7 +103,7 @@
 <text x="1450" y="420" text-anchor="start" class="lbl">תיאור הקריאה  ✎</text>
 <rect x="500" y="430" width="950" height="105" class="input"/>
 <text x="1428" y="458" text-anchor="start">יש לבדוק חיווט במחרוזות 7–9 ולהחליף נתיך במקרה הצורך.</text>
-<text x="1428" y="484" text-anchor="start" class="sm">התיאור נשאר באותו מקום וניתן לעריכה לאורך התהליך.</text>
+<text x="1428" y="484" text-anchor="start" class="sm">התקלה החלה בשעות הבוקר ונמשכת גם לאחר אתחול המערכת.</text>
 <text x="1450" y="570" text-anchor="start" class="lbl">ממירים תקולים  ✎</text>
 <rect x="1310" y="580" width="140" height="28" fill="#eee" stroke="#bbb" rx="14"/>
 <text x="1435" y="599" text-anchor="start">ממיר 03  ×</text>
@@ -115,9 +114,9 @@
 <text x="1450" y="718" text-anchor="start" class="lbl">תיאור ביצוע  ✎</text>
 <rect x="500" y="728" width="950" height="70" class="input"/>
 <text x="1428" y="757" text-anchor="start">הוחלף נתיך שרוף וחודש חיבור במחרוזת 7. הממיר חזר לפעילות תקינה.</text>
-<text x="1428" y="782" text-anchor="start" class="sm">תמונות הביצוע מתווספות לאותו אוסף תמונות דרך הטאב „תמונות”.</text>
+<text x="1428" y="782" text-anchor="start" class="sm">הייצור והניטור נבדקו לאחר התיקון ונמצאו תקינים.</text>
     <rect x="120" y="850" width="1360" height="72" class="panel"/>
     <text x="1450" y="882" text-anchor="start" class="h2">פעילות אחרונה</text>
-    <text x="1450" y="906" text-anchor="start" class="sm">הפעילות נשארת בתחתית החלון; החלון עצמו ניתן לגלילה במסכים נמוכים יותר.</text>
+    <text x="1450" y="906" text-anchor="start" class="sm">11:32 · דנה לוי עדכנה את פרטי הקריאה</text>
   </g>
 </svg>
