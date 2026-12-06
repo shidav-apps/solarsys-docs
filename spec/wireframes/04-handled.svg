@@ -123,7 +123,7 @@
 <rect x="910" y="578" width="300" height="36" class="ro"/>
 <text x="1196" y="601" text-anchor="start">נותרו 4 שעות · יעד: 8.12.2026 09:00</text>
     <rect x="480" y="645" width="1000" height="180" fill="#f7f7f7" stroke="#888"/>
-<text x="1450" y="676" text-anchor="start" class="h2">פרטי ביצוע · ניתנים לעריכה בשלב טופל</text>
+<text x="1450" y="676" text-anchor="start" class="h2">פרטי ביצוע · מולאו על ידי הטכנאי בשיבוץ · לעריכה גם בטופל (מנהל או בקר)</text>
 <text x="1450" y="700" text-anchor="start" class="sm">פרטי שיבוץ 🔒: 8 בדצמבר 2026 · 09:30 · טכנאי: משה ביטון</text>
 <text x="1450" y="722" text-anchor="start" class="lbl">תיאור ביצוע  ✎</text>
 <rect x="500" y="730" width="950" height="70" class="input"/>

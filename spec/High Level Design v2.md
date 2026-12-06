@@ -6,7 +6,7 @@ Status transitions are performed through a strip of **dedicated status-action bu
 
 The status stepper is shown only after the service call has been created and has an actual status. It is not shown in either pre-creation screen. Once the call exists, the stepper preserves the four principal lifecycle stages — Awaiting, Scheduling, Handled, and Closed — but the active step uses the exact current status name when it is a subtype. For example, the Awaiting step displays "Awaiting Customer" when that is the current status, and the terminal step displays "Reopened" instead of "Closed" for a reopened call.
 
-There is intentionally **no "In Execution" status**. The scheduled date and time are never locked: the manager sets them in Scheduling, and the technician may also change them at any point before the visit. The call therefore remains in Scheduling until the technician actually performs the service, and then moves directly to Handled.
+There is intentionally **no "In Execution" status**. The scheduled date and time are never locked: the manager sets them in Scheduling, and the technician may also change them at any point before the visit. The call therefore remains in Scheduling while the technician performs the service — the technician summarizes the work in the execution details during this status — and then moves directly to Handled.
 
 ### SLA and Priority
 
@@ -24,7 +24,7 @@ The site's contact people are displayed in a dedicated, always-visible side pane
 Stage-specific fields are shown in a separate, consistently positioned section:
 
 - Scheduling details are editable only in Scheduling. They are shown read-only in later stages.
-- Execution details are editable only in Handled.
+- Execution details are editable in Scheduling and in Handled. The technician fills them in while the call is still in Scheduling, since the service is performed in that status; in Handled they are typically revised by other personnel, such as a manager or a monitor.
 - Closed and Reopened are fully read-only.
 
 Photos are one shared collection throughout the service call lifecycle. Users may upload photos in Awaiting or Scheduling and may continue adding or updating that same collection in Handled. There are no separate "before", "after", or execution-only photo fields.
@@ -92,8 +92,10 @@ Photos and any manual priority adjustment are intentionally deferred until after
    - Date and time of the service call.
    - Assigned technician.
 2. The technician may also change the date or time while the call is in Scheduling — the scheduled slot is never locked.
-3. All other call details remain editable.
-4. The status-action strip shows:
+3. The technician performs the service while the call is still in Scheduling, and summarizes the work in the execution details:
+   - Execution Description.
+4. All other call details remain editable.
+5. The status-action strip shows:
    - **Move to Handled** — a dedicated button, available only when all required scheduling fields are valid. It is used when the technician has performed the service.
    - **Return to Awaiting** — a button that opens the list of awaiting statuses. Selecting one requires confirmation because it deletes the scheduling details.
 
@@ -101,14 +103,15 @@ Photos and any manual priority adjustment are intentionally deferred until after
 
 ![Service call — Scheduling](./wireframes/03-scheduling.svg)
 
-**Available actions:** Enter the scheduling details and edit the original call details, including the Service Call Type and Priority. Both the manager and the technician may update the date and time for as long as the call remains in Scheduling. Move forward with the dedicated "Move to Handled" button once the service has been performed, or return to a specific Awaiting status via the list button, which requires confirmation because it deletes the scheduling details.
+**Available actions:** Enter the scheduling details and edit the original call details, including the Service Call Type and Priority. Both the manager and the technician may update the date and time for as long as the call remains in Scheduling. While performing the service, the technician fills in the Execution Description in the execution details section. Move forward with the dedicated "Move to Handled" button once the service has been performed, or return to a specific Awaiting status via the list button, which requires confirmation because it deletes the scheduling details.
 
 ## Status: Handled
 
 1. The technician has performed the service; the call moved here directly from Scheduling.
 2. The manager reviews the service call and ensures that all necessary actions were completed.
-3. Execution details are added and edited in this stage:
+3. The execution details that the technician filled in during Scheduling remain editable:
    - Execution Description.
+   - In this stage they are typically edited by other personnel — a manager or a monitor.
 4. The regular service-call fields can still be modified. The scheduling details are shown read-only.
 5. The status-action strip shows the two closure outcomes as dedicated buttons:
    - **Close**.
@@ -118,7 +121,7 @@ Photos and any manual priority adjustment are intentionally deferred until after
 
 ![Service call — Handled](./wireframes/04-handled.svg)
 
-**Available actions:** Review and edit the execution description and photos, expand the original call details, complete the review checklist, and close the call with the dedicated "Close" button or reopen it with the dedicated "Reopen" button. Returning to Awaiting or Scheduling is not allowed.
+**Available actions:** Review and edit the execution description that the technician filled in during Scheduling (typically by a manager or monitor), update photos, expand the original call details, complete the review checklist, and close the call with the dedicated "Close" button or reopen it with the dedicated "Reopen" button. Returning to Awaiting or Scheduling is not allowed.
 
 ## Status: Closed
 

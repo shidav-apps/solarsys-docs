@@ -121,21 +121,28 @@
 <text x="1230" y="570" text-anchor="start" class="lbl">SLA  🔒 מחושב אוטומטית</text>
 <rect x="910" y="578" width="300" height="36" class="ro"/>
 <text x="1196" y="601" text-anchor="start">נותרו 30 שעות · יעד: 8.12.2026 09:00</text>
-    <rect x="480" y="645" width="1000" height="180" fill="#fffdf3" stroke="#888"/>
-<text x="1450" y="680" text-anchor="start" class="h2">פרטי שיבוץ · ניתנים לעריכה רק בשלב זה</text>
-<text x="1450" y="705" text-anchor="start" class="lbl">תאריך  ✎</text>
-<rect x="1180" y="713" width="270" height="40" class="input"/>
-<text x="1436" y="739" text-anchor="start">8 בדצמבר 2026</text>
-<text x="1194" y="739" text-anchor="start" style="fill:#888">▾</text>
-<text x="1150" y="705" text-anchor="start" class="lbl">שעה  ✎</text>
-<rect x="1030" y="713" width="120" height="40" class="input"/>
-<text x="1136" y="739" text-anchor="start">09:30</text>
-<text x="1044" y="739" text-anchor="start" style="fill:#888">▾</text>
-<text x="1000" y="705" text-anchor="start" class="lbl">טכנאי משויך  ✎</text>
-<rect x="690" y="713" width="310" height="40" class="input"/>
-<text x="986" y="739" text-anchor="start">משה ביטון</text>
-<text x="704" y="739" text-anchor="start" style="fill:#888">▾</text>
-<text x="1450" y="790" text-anchor="start" class="sm">גם הטכנאי רשאי לעדכן את התאריך והשעה כל עוד הקריאה בשיבוץ — מועד הביצוע אינו ננעל.</text>
+    <rect x="990" y="638" width="490" height="190" fill="#fffdf3" stroke="#888"/>
+<text x="1460" y="668" text-anchor="start" class="h2">פרטי שיבוץ · לעריכה בשלב זה בלבד</text>
+<text x="1460" y="694" text-anchor="start" class="lbl">תאריך  ✎</text>
+<rect x="1250" y="702" width="210" height="36" class="input"/>
+<text x="1446" y="725" text-anchor="start">8 בדצמבר 2026</text>
+<text x="1264" y="725" text-anchor="start" style="fill:#888">▾</text>
+<text x="1220" y="694" text-anchor="start" class="lbl">שעה  ✎</text>
+<rect x="1120" y="702" width="90" height="36" class="input"/>
+<text x="1206" y="725" text-anchor="start">09:30</text>
+<text x="1460" y="760" text-anchor="start" class="lbl">טכנאי משויך  ✎</text>
+<rect x="1180" y="768" width="280" height="36" class="input"/>
+<text x="1446" y="791" text-anchor="start">משה ביטון</text>
+<text x="1194" y="791" text-anchor="start" style="fill:#888">▾</text>
+<text x="1460" y="820" text-anchor="start" class="sm">גם הטכנאי מעדכן תאריך ושעה — מועד הביצוע אינו ננעל.</text>
+    <rect x="480" y="638" width="490" height="190" fill="#f7f7f7" stroke="#888"/>
+<text x="950" y="668" text-anchor="start" class="h2">פרטי ביצוע · לעריכה בשיבוץ ובטופל</text>
+<text x="950" y="690" text-anchor="start" class="sm">הטכנאי מסכם כאן את העבודה בזמן הביצוע, עוד בסטטוס שיבוץ.</text>
+<text x="950" y="714" text-anchor="start" class="lbl">תיאור ביצוע  ✎</text>
+<rect x="500" y="722" width="450" height="70" class="input"/>
+<text x="928" y="748" text-anchor="start">הוחלף נתיך שרוף וחודש חיבור</text>
+<text x="928" y="772" text-anchor="start">במחרוזת 7. הממיר חזר לפעול.</text>
+<text x="950" y="818" text-anchor="start" class="sm">בשלב טופל ממשיכים לערוך — בדרך כלל מנהל או בקר.</text>
     <rect x="120" y="850" width="1360" height="72" class="panel"/>
     <text x="1450" y="882" text-anchor="start" class="h2">פעילות אחרונה</text>
     <text x="1450" y="906" text-anchor="start" class="sm">11:32 · דנה לוי עדכנה את פרטי הקריאה</text>
