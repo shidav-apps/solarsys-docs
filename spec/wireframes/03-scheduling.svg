@@ -10,6 +10,7 @@
     .btn { font-size:14px; font-weight:700; }
     .bold { font-weight:700; }
     .input { fill:#fff; stroke:#b7b7b7; }
+    .ro { fill:#f5f5f5; stroke:#ccc; }
     .panel { fill:#f8f8f8; stroke:#ccc; }
     .step { font-size:11px; }
   </style>
@@ -37,7 +38,7 @@
 <text x="1500" y="351" text-anchor="start">22/611</text>
 <text x="1300" y="351" text-anchor="start" class="bold">רפת אפיקים</text>
 <text x="900" y="351" text-anchor="start">תחזוקה</text>
-<text x="300" y="351" text-anchor="start">בביצוע</text>
+<text x="300" y="351" text-anchor="start">בשיבוץ</text>
 <rect x="70" y="386" width="1460" height="65" fill="#fff" stroke="#ddd"/>
 <text x="1500" y="416" text-anchor="start">22/610</text>
 <text x="1300" y="416" text-anchor="start" class="bold">מושב דקל</text>
@@ -47,7 +48,7 @@
   <g id="modal" direction="rtl">
     <rect x="70" y="40" width="1460" height="920" rx="8" fill="#fff" stroke="#777" stroke-width="1.5"/>
     <rect x="70" y="40" width="1460" height="66" rx="8" fill="#fafafa" stroke="#ddd"/>
-    <text x="1490" y="72" text-anchor="start" class="h1">קריאת שירות 22/613</text><text x="1490" y="96" text-anchor="start" class="sm">סטטוס נוכחי: בשיבוץ</text><text x="98" y="80" text-anchor="middle" class="h1">×</text>
+    <text x="1490" y="72" text-anchor="start" class="h1">קריאת שירות 22/613</text><text x="1490" y="96" text-anchor="start" class="sm">סטטוס נוכחי: בשיבוץ · SLA: נותרו 30 שעות</text><text x="98" y="80" text-anchor="middle" class="h1">×</text>
     <rect x="1360" y="120" width="120" height="26" fill="#fff" stroke="#aaa" rx="13"/>
 <text x="1420" y="138" text-anchor="middle" class="step" style="fill:#777">ממתין</text>
 <text x="1348" y="138" text-anchor="middle" style="fill:#999">‹</text>
@@ -55,17 +56,15 @@
 <text x="1280" y="138" text-anchor="middle" class="step" style="fill:#fff">בשיבוץ</text>
 <text x="1208" y="138" text-anchor="middle" style="fill:#999">‹</text>
 <rect x="1080" y="120" width="120" height="26" fill="#fff" stroke="#aaa" rx="13"/>
-<text x="1140" y="138" text-anchor="middle" class="step" style="fill:#777">בביצוע</text>
+<text x="1140" y="138" text-anchor="middle" class="step" style="fill:#777">טופל</text>
 <text x="1068" y="138" text-anchor="middle" style="fill:#999">‹</text>
 <rect x="940" y="120" width="120" height="26" fill="#fff" stroke="#aaa" rx="13"/>
-<text x="1000" y="138" text-anchor="middle" class="step" style="fill:#777">טופל</text>
-<text x="928" y="138" text-anchor="middle" style="fill:#999">‹</text>
-<rect x="800" y="120" width="120" height="26" fill="#fff" stroke="#aaa" rx="13"/>
-<text x="860" y="138" text-anchor="middle" class="step" style="fill:#777">סגור</text>
-    <rect x="1240" y="165" width="240" height="42" fill="#404040" stroke="#404040" rx="3"/>
-<text x="1360" y="192" text-anchor="middle" class="btn" style="fill:#fff">שינוי סטטוס  ▾</text>
-<text x="1215" y="193" text-anchor="start" class="sm">יעדים חוקיים: אחד מסטטוסי ההמתנה · ביצוע</text>
-<text x="430" y="193" text-anchor="start" class="sm">⚠ מעבר להמתנה מוחק את פרטי השיבוץ</text>
+<text x="1000" y="138" text-anchor="middle" class="step" style="fill:#777">סגור</text>
+    <rect x="1320" y="165" width="160" height="42" fill="#404040" stroke="#404040" rx="3"/>
+<text x="1400" y="192" text-anchor="middle" class="btn" style="fill:#fff">העברה לטופל</text>
+<rect x="1110" y="165" width="190" height="42" fill="#fff" stroke="#888" rx="3"/>
+<text x="1205" y="192" text-anchor="middle" class="btn">החזרה להמתנה  ▾</text>
+<text x="1080" y="193" text-anchor="start" class="sm">⚠ חזרה להמתנה מוחקת את פרטי השיבוץ · העברה לטופל זמינה רק כששדות השיבוץ תקינים</text>
     <rect x="120" y="235" width="330" height="210" class="panel"/>
 <text x="420" y="268" text-anchor="start" class="h2">האתר  🔒</text>
 <text x="420" y="306" text-anchor="start" class="bold">גבים — שדה א׳</text>
@@ -74,18 +73,29 @@
 <text x="420" y="394" text-anchor="start">חוזה: מלא · זמן תגובה 48 שעות</text>
 <text x="420" y="422" text-anchor="start">מנהל אתר: יוסי פרץ</text>
 
-    <rect x="120" y="475" width="330" height="300" class="panel"/>
-<text x="420" y="508" text-anchor="start" class="h2">היסטוריית האתר</text>
-<text x="420" y="548" text-anchor="start">22/581 · תקלה בממיר · סגור</text>
-<text x="420" y="584" text-anchor="start">22/544 · ניקוי · סגור</text>
-<text x="420" y="620" text-anchor="start">22/510 · פיקוח שנתי · סגור</text>
-<text x="420" y="700" text-anchor="start" class="sm">האתר אינו ניתן לשינוי</text>
+    <rect x="120" y="475" width="330" height="230" class="panel"/>
+<text x="420" y="508" text-anchor="start" class="h2">אנשי קשר באתר  🔒</text>
+<text x="420" y="540" text-anchor="start">יוסי פרץ · מנהל אתר</text>
+<rect x="150" y="524" width="64" height="22" rx="11" fill="#fffdf3" stroke="#999"/>
+<text x="182" y="540" text-anchor="middle" class="sm">לעדכון</text>
+<text x="420" y="560" text-anchor="start" class="sm">052-1234567</text>
+<text x="420" y="596" text-anchor="start">רונית כהן · נציגת לקוח</text>
+<rect x="150" y="580" width="64" height="22" rx="11" fill="#fffdf3" stroke="#999"/>
+<text x="182" y="596" text-anchor="middle" class="sm">לעדכון</text>
+<text x="420" y="616" text-anchor="start" class="sm">054-7654321</text>
+<text x="420" y="652" text-anchor="start">אבי לוי · חשמלאי</text>
+<text x="420" y="672" text-anchor="start" class="sm">050-9988776</text>
+<text x="420" y="696" text-anchor="start" class="sm">צפייה בלבד · מנוהל בכרטיס האתר</text>
+
+    <rect x="120" y="735" width="330" height="100" class="panel"/>
+<text x="420" y="763" text-anchor="start" class="h2">היסטוריית האתר</text>
+<text x="420" y="792" text-anchor="start" class="sm">22/581 · תקלה בממיר · סגור</text>
+<text x="420" y="816" text-anchor="start" class="sm">22/544 · ניקוי · סגור</text>
     <rect x="480" y="235" width="1000" height="52" fill="#f2f2f2" stroke="#ccc"/>
 <rect x="1270" y="235" width="210" height="52" fill="#fff" stroke="#999"/>
 <text x="1375" y="267" text-anchor="middle" class="h2">פרטי קריאה</text>
 <text x="1160" y="267" text-anchor="middle">תמונות (2)</text>
-<text x="980" y="267" text-anchor="middle">אנשי קשר (3)</text>
-<text x="800" y="267" text-anchor="middle">היסטוריה</text>
+<text x="1000" y="267" text-anchor="middle">היסטוריה</text>
     <rect x="480" y="287" width="1000" height="330" class="panel"/>
 <text x="1450" y="320" text-anchor="start" class="h2">פרטי הקריאה · ניתנים לעריכה בכל שלב שאינו סגור</text>
 <text x="1450" y="345" text-anchor="start" class="lbl">סוג קריאת שירות  ✎</text>
@@ -104,11 +114,13 @@
 <rect x="500" y="430" width="950" height="105" class="input"/>
 <text x="1428" y="458" text-anchor="start">יש לבדוק חיווט במחרוזות 7–9 ולהחליף נתיך במקרה הצורך.</text>
 <text x="1428" y="484" text-anchor="start" class="sm">התקלה החלה בשעות הבוקר ונמשכת גם לאחר אתחול המערכת.</text>
-<text x="1450" y="570" text-anchor="start" class="lbl">ממירים תקולים  ✎</text>
-<rect x="1310" y="580" width="140" height="28" fill="#eee" stroke="#bbb" rx="14"/>
-<text x="1435" y="599" text-anchor="start">ממיר 03  ×</text>
-<rect x="1155" y="580" width="140" height="28" fill="#eee" stroke="#bbb" rx="14"/>
-<text x="1280" y="599" text-anchor="start">ממיר 07  ×</text>
+<text x="1450" y="570" text-anchor="start" class="lbl">עדיפות  ✎</text>
+<rect x="1270" y="578" width="180" height="36" class="input"/>
+<text x="1436" y="601" text-anchor="start">גבוהה</text>
+<text x="1284" y="601" text-anchor="start" style="fill:#888">▾</text>
+<text x="1230" y="570" text-anchor="start" class="lbl">SLA  🔒 מחושב אוטומטית</text>
+<rect x="910" y="578" width="300" height="36" class="ro"/>
+<text x="1196" y="601" text-anchor="start">נותרו 30 שעות · יעד: 8.12.2026 09:00</text>
     <rect x="480" y="645" width="1000" height="180" fill="#fffdf3" stroke="#888"/>
 <text x="1450" y="680" text-anchor="start" class="h2">פרטי שיבוץ · ניתנים לעריכה רק בשלב זה</text>
 <text x="1450" y="705" text-anchor="start" class="lbl">תאריך  ✎</text>
@@ -123,6 +135,7 @@
 <rect x="690" y="713" width="310" height="40" class="input"/>
 <text x="986" y="739" text-anchor="start">משה ביטון</text>
 <text x="704" y="739" text-anchor="start" style="fill:#888">▾</text>
+<text x="1450" y="790" text-anchor="start" class="sm">גם הטכנאי רשאי לעדכן את התאריך והשעה כל עוד הקריאה בשיבוץ — מועד הביצוע אינו ננעל.</text>
     <rect x="120" y="850" width="1360" height="72" class="panel"/>
     <text x="1450" y="882" text-anchor="start" class="h2">פעילות אחרונה</text>
     <text x="1450" y="906" text-anchor="start" class="sm">11:32 · דנה לוי עדכנה את פרטי הקריאה</text>

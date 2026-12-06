@@ -51,7 +51,7 @@
 <text x="680" y="367" text-anchor="start">ירידת תפוקה</text>
 <text x="430" y="367" text-anchor="start">משה ביטון</text>
 <rect x="120" y="354" width="120" height="26" fill="#eee" stroke="#bbb" rx="13"/>
-<text x="180" y="372" text-anchor="middle" class="sm">בביצוע</text>
+<text x="180" y="372" text-anchor="middle" class="sm">בשיבוץ</text>
 <rect x="60" y="402" width="1080" height="62" fill="#fff" stroke="#ddd"/>
 <text x="1115" y="429" text-anchor="start">22/610</text>
 <text x="960" y="429" text-anchor="start" class="bold">מושב דקל — סככה 3</text>
@@ -111,9 +111,10 @@
 <text x="1075" y="420" text-anchor="start" class="sm">מספיק מידע ראשוני שמסביר מדוע נפתחת הקריאה.</text>
 <rect x="410" y="488" width="680" height="142" class="panel"/>
 <text x="1070" y="516" text-anchor="start" class="h2">את שאר הפרטים משלימים לאחר היצירה</text>
-<text x="1070" y="545" text-anchor="start">תמונות · ממירים תקולים · מי דיווח · מי מקבל עדכונים · אנשי קשר באתר</text>
-<text x="1070" y="574" text-anchor="start" class="sm">לאחר יצירת הקריאה היא נשמרת מיד, וניתן להמשיך לערוך אותה בבטחה</text>
-<text x="1070" y="594" text-anchor="start" class="sm">במסך „ממתין” או „בשיבוץ”, בלי להסתכן באובדן מידע שכבר הוזן.</text>
+<text x="1070" y="545" text-anchor="start">תמונות · עדכון עדיפות במידת הצורך</text>
+<text x="1070" y="574" text-anchor="start" class="sm">עם יצירת הקריאה מחושב אוטומטית SLA (לפי חוזה האתר וסוג הקריאה) ונקבעת עדיפות</text>
+<text x="1070" y="594" text-anchor="start" class="sm">התחלתית. אנשי הקשר של האתר מוצגים לקריאה בלבד. הקריאה נשמרת מיד וניתן</text>
+<text x="1070" y="614" text-anchor="start" class="sm">להמשיך לערוך אותה בבטחה במסך „ממתין” או „בשיבוץ”.</text>
 <rect x="110" y="184" width="270" height="300" class="panel"/>
 <text x="360" y="210" text-anchor="start" class="h2">פרטי האתר</text>
 <text x="360" y="238" text-anchor="start" class="bold">גבים — שדה א׳</text>
