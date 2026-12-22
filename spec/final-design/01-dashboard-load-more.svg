@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <style>
+    text { font-family:Heebo,Roboto,"Segoe UI",Arial,sans-serif; direction:rtl; unicode-bidi:plaintext; fill:#333; font-size:14px }
+    .logo { direction:ltr; font-size:20px; font-weight:700; fill:#2D52A0 }
+    .title { font-size:24px; font-weight:600; fill:#1F3B78 }
+    .small { font-size:12px; fill:#6B6B6B }
+    .value { font-size:28px; font-weight:600; fill:#1F3B78 }
+    .heading { font-size:12px; font-weight:500; fill:#6B6B6B }
+    .id { fill:#2D52A0; font-weight:600 }
+    .white { fill:#fff; font-weight:600 }
+    .badge { font-size:12px; font-weight:500 }
+    .section { font-size:12px; fill:#6B6B6B; font-weight:600 }
+  </style>
+  <defs><filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#1F3B78" flood-opacity=".18"/></filter></defs>
+  <rect width="1600" height="1000" fill="#F3F6FB"/>
+  <path d="M1200 0h400v4h-400z" fill="#FAB719"/><path d="M800 0h400v4H800z" fill="#E61B7A"/><path d="M400 0h400v4H400z" fill="#2DA948"/><path d="M0 0h400v4H0z" fill="#2D52A0"/>
+  <rect y="4" width="1600" height="56" fill="#fff"/><path d="M0 60h1600" stroke="#E1E7F2"/>
+  <text x="1565" y="40" text-anchor="end" class="logo">SolarSys</text>
+  <text x="1380" y="39" text-anchor="start" style="fill:#2D52A0;font-weight:600">קריאות שירות</text>
+  <path d="M1285 58h95" stroke="#2D52A0" stroke-width="3"/>
+  <rect x="170" y="13" width="420" height="36" rx="8" fill="#F6F8FC" stroke="#E1E7F2"/>
+  <text x="574" y="36" text-anchor="start" class="small">חיפוש קריאות, אתרים, לקוחות ואנשי קשר...</text>
+  <circle cx="92" cy="31" r="18" fill="#D6DEEF"/><text x="92" y="36" text-anchor="middle" style="fill:#1F3B78;font-weight:600">מש</text>
+  <text x="1530" y="112" text-anchor="start" class="title">קריאות שירות</text>
+  <rect x="70" y="80" width="190" height="42" rx="8" fill="#2D52A0"/><text x="165" y="106" text-anchor="middle" class="white">＋ קריאת שירות חדשה</text>
+  <rect x="275" y="80" width="112" height="42" rx="8" fill="#fff" stroke="#E1E7F2"/><text x="331" y="106" text-anchor="middle">ייצוא CSV</text>
+  <g fill="#fff" stroke="#E1E7F2">
+    <rect x="1246" y="145" width="284" height="116" rx="12"/><rect x="952" y="145" width="284" height="116" rx="12"/>
+    <rect x="658" y="145" width="284" height="116" rx="12"/><rect x="364" y="145" width="284" height="116" rx="12"/><rect x="70" y="145" width="284" height="116" rx="12"/>
+  </g>
+  <text x="1512" y="173" text-anchor="start" class="small">קריאות פעילות</text><text x="1512" y="212" text-anchor="start" class="value">1,800</text><text x="1512" y="239" text-anchor="start" class="small">ממתינות, בשיבוץ או בטיפול לאחר ביצוע</text>
+  <text x="1218" y="173" text-anchor="start" class="small">חריגה / סיכון SLA</text><text x="1218" y="212" text-anchor="start" class="value" style="fill:#B42318">25</text><text x="1218" y="239" text-anchor="start" class="small">קריאות בחריגה או בסיכון</text>
+  <text x="924" y="173" text-anchor="start" class="small">ללא טכנאי</text><text x="924" y="212" text-anchor="start" class="value">100</text><text x="924" y="239" text-anchor="start" class="small">ממתינות או בשיבוץ</text>
+  <text x="630" y="173" text-anchor="start" class="small">מתוכננות להיום</text><text x="630" y="212" text-anchor="start" class="value">12</text><text x="630" y="239" text-anchor="start" class="small">בסטטוס שיבוץ</text>
+  <text x="336" y="173" text-anchor="start" class="small">טופלו וממתינות לסגירה</text><text x="336" y="212" text-anchor="start" class="value">500</text><text x="336" y="239" text-anchor="start" class="small">נדרשת בדיקה</text>
+  <path d="M1262 258h252" stroke="#2D52A0" stroke-width="3"/><path d="M968 258h252" stroke="#B42318" stroke-width="3"/><path d="M674 258h252" stroke="#FAB719" stroke-width="3"/><path d="M380 258h252" stroke="#7F97CF" stroke-width="3"/><path d="M86 258h252" stroke="#2DA948" stroke-width="3"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7">
+    <circle cx="1280" cy="177" r="16" fill="#EEF2FA" stroke="none"/><path d="M1275 173h10m-10 4h10m-10 4h10" stroke="#2D52A0"/>
+    <circle cx="986" cy="177" r="16" fill="#FDE7E5" stroke="none"/><circle cx="986" cy="177" r="7" stroke="#B42318"/><path d="M986 173v5m0 3v.2" stroke="#B42318"/>
+    <circle cx="692" cy="177" r="16" fill="#FEF1CC" stroke="none"/><circle cx="692" cy="174" r="3" stroke="#8A5A00"/><path d="M686 182c1-4 11-4 12 0" stroke="#8A5A00"/>
+    <circle cx="398" cy="177" r="16" fill="#EEF2FA" stroke="none"/><rect x="391" y="172" width="14" height="12" rx="2" stroke="#2D52A0"/><path d="M391 176h14m-10-6v4m6-4v4" stroke="#2D52A0"/>
+    <circle cx="104" cy="177" r="16" fill="#DFF3E3" stroke="none"/><path d="M98 177l4 4 8-9" stroke="#1E8A3A"/>
+  </g>
+  <rect x="70" y="285" width="1460" height="670" rx="12" fill="#fff" stroke="#E1E7F2"/>
+  <text x="1508" y="318" text-anchor="start" class="id">כל הקריאות  3,200</text>
+  <path d="M1398 336h110" stroke="#2D52A0" stroke-width="3"/>
+  <text x="1350" y="318" text-anchor="start" class="small">ממתינות  400</text>
+  <text x="1220" y="318" text-anchor="start" class="small">בשיבוץ  900</text>
+  <text x="1100" y="318" text-anchor="start" class="small">טופלו  500</text>
+  <text x="990" y="318" text-anchor="start" class="small">סגורות  1,200</text>
+  <text x="875" y="318" text-anchor="start" class="small">נפתחו מחדש  200</text>
+  <rect x="565" y="295" width="165" height="32" rx="7" fill="#fff" stroke="#C9D3E8"/><text x="647" y="316" text-anchor="middle" class="small">בחירת סטטוסים ▾</text><path d="M70 337h1460" stroke="#E1E7F2"/>
+  <text x="90" y="369" text-anchor="end" class="small">3,200 קריאות מתאימות</text>
+  <text x="1510" y="369" text-anchor="start" class="small">סינון לפי</text>
+  <rect x="1330" y="346" width="100" height="36" rx="18" fill="#fff" stroke="#C9D3E8" stroke-dasharray="4 3"/>
+  <text x="1380" y="369" text-anchor="middle">＋ עדיפות</text>
+  <rect x="1234" y="346" width="86" height="36" rx="18" fill="#fff" stroke="#C9D3E8" stroke-dasharray="4 3"/>
+  <text x="1277" y="369" text-anchor="middle">＋ SLA</text>
+  <rect x="1124" y="346" width="100" height="36" rx="18" fill="#fff" stroke="#C9D3E8" stroke-dasharray="4 3"/>
+  <text x="1174" y="369" text-anchor="middle">＋ אתר</text>
+  <rect x="1014" y="346" width="100" height="36" rx="18" fill="#fff" stroke="#C9D3E8" stroke-dasharray="4 3"/>
+  <text x="1064" y="369" text-anchor="middle">＋ אזור</text>
+  <rect x="904" y="346" width="100" height="36" rx="18" fill="#fff" stroke="#C9D3E8" stroke-dasharray="4 3"/>
+  <text x="954" y="369" text-anchor="middle">＋ לקוח</text>
+  <rect x="794" y="346" width="100" height="36" rx="18" fill="#fff" stroke="#C9D3E8" stroke-dasharray="4 3"/>
+  <text x="844" y="369" text-anchor="middle">＋ סוג</text>
+  <rect x="680" y="346" width="104" height="36" rx="18" fill="#fff" stroke="#C9D3E8" stroke-dasharray="4 3"/>
+  <text x="732" y="369" text-anchor="middle">＋ טכנאי</text>
+  <rect x="565" y="346" width="105" height="36" rx="18" fill="#fff" stroke="#C9D3E8" stroke-dasharray="4 3"/>
+  <text x="617.5" y="369" text-anchor="middle">＋ מועד</text>
+  <rect x="435" y="346" width="120" height="36" rx="18" fill="#fff" stroke="#C9D3E8" stroke-dasharray="4 3"/>
+  <text x="495" y="369" text-anchor="middle">＋ טקסט חופשי</text>
+  <rect x="325" y="346" width="100" height="36" rx="18" fill="#fff" stroke="#C9D3E8" stroke-dasharray="4 3"/>
+  <text x="375" y="369" text-anchor="middle">＋ לחיוב</text>
+  <g transform="translate(0 0)">
+  <path d="M71 392h1458v42H71z" fill="#F6F8FC"/><path d="M70 392h1460M70 434h1460" stroke="#E1E7F2"/>
+  <text x="1510" y="418" text-anchor="start" class="heading">קריאה</text><text x="1380" y="418" text-anchor="start" class="heading">עדיפות ↓</text><text x="1240" y="418" text-anchor="start" class="heading">SLA</text><text x="1095" y="418" text-anchor="start" class="heading">סטטוס</text><text x="930" y="418" text-anchor="start" class="heading">אתר</text><text x="725" y="418" text-anchor="start" class="heading">לקוח</text><text x="550" y="418" text-anchor="start" class="heading">סוג / אבחנה ↕</text><text x="330" y="418" text-anchor="start" class="heading">טכנאי</text><text x="190" y="418" text-anchor="start" class="heading">מועד</text>
+  </g>
+  <g transform="translate(0 0)">
+  <g stroke="#EEF2FA"><path d="M70 505h1460M70 576h1460M70 647h1460M70 718h1460M70 789h1460"/></g>
+  <g><rect x="1112" y="447" width="136" height="25" rx="6" fill="#FDE7E5"/><rect x="1112" y="518" width="136" height="25" rx="6" fill="#FEF1CC"/><rect x="1112" y="589" width="136" height="25" rx="6" fill="#DFF3E3"/><rect x="1112" y="660" width="136" height="25" rx="6" fill="#EEF2FA"/><rect x="1112" y="731" width="136" height="25" rx="6" fill="#EEF2FA"/>
+  <rect x="971" y="447" width="132" height="25" rx="12" fill="#E3EAF7"/><rect x="971" y="518" width="132" height="25" rx="12" fill="#FEF1CC"/><rect x="971" y="589" width="132" height="25" rx="12" fill="#FEF1CC"/><rect x="971" y="660" width="132" height="25" rx="12" fill="#DFF3E3"/><rect x="971" y="731" width="132" height="25" rx="12" fill="#EEF2FA"/></g>
+  <rect x="1384" y="451" width="4" height="16" rx="2" fill="#B42318"/><rect x="1384" y="522" width="4" height="16" rx="2" fill="#E0A100"/><rect x="1384" y="593" width="4" height="16" rx="2" fill="#2D52A0"/><rect x="1384" y="664" width="4" height="16" rx="2" fill="#2D52A0"/><rect x="1384" y="735" width="4" height="16" rx="2" fill="#8C9BB8"/>
+  <text x="1510" y="463" text-anchor="start" class="id">22/613</text><text x="1510" y="486" text-anchor="start" class="small">22/12/26</text><text x="1376" y="465" text-anchor="start">קריטית</text><text x="1240" y="465" text-anchor="start" style="fill:#B42318">באיחור 3 שעות</text><text x="1095" y="465" text-anchor="start" style="fill:#2D52A0">ממתין ללקוח</text><text x="930" y="465" text-anchor="start">רפת יפעת</text><text x="725" y="465" text-anchor="start">קיבוץ יפעת</text><text x="550" y="465" text-anchor="start">תקלה</text><text x="550" y="487" text-anchor="start" class="small">תקלה בממיר</text><rect x="390" y="473" width="72" height="20" rx="10" fill="#FFF2CC"/><text x="426" y="487" text-anchor="middle" class="small" style="fill:#8A5A00">לחיוב</text><text x="330" y="465" text-anchor="start" class="small">לא שויך</text><text x="190" y="465" text-anchor="start">—</text>
+  <text x="1510" y="534" text-anchor="start" class="id">22/612</text><text x="1510" y="557" text-anchor="start" class="small">22/12/26</text><text x="1376" y="536" text-anchor="start">גבוהה</text><text x="1240" y="536" text-anchor="start" style="fill:#8A5A00">נותרו שעתיים</text><text x="1095" y="536" text-anchor="start" style="fill:#8A5A00">בשיבוץ</text><text x="930" y="536" text-anchor="start">מושב גבע</text><text x="725" y="536" text-anchor="start">אגודה שיתופית</text><text x="550" y="536" text-anchor="start">תקלה</text><text x="550" y="558" text-anchor="start" class="small">ירידת תפוקה</text><text x="330" y="536" text-anchor="start">משה ביטון</text><text x="190" y="536" text-anchor="start">22/12  14:00</text>
+  <text x="1510" y="605" text-anchor="start" class="id">22/611</text><text x="1510" y="628" text-anchor="start" class="small">21/12/26</text><text x="1376" y="607" text-anchor="start">בינונית</text><text x="1240" y="607" text-anchor="start" style="fill:#1E8A3A">נותרו 36 שעות</text><text x="1095" y="607" text-anchor="start" style="fill:#8A5A00">בשיבוץ</text><text x="930" y="607" text-anchor="start">גבים — שדה א׳</text><text x="725" y="607" text-anchor="start">קיבוץ גבים</text><text x="550" y="607" text-anchor="start">תחזוקה</text><text x="330" y="607" text-anchor="start">דניאל כהן</text><text x="190" y="607" text-anchor="start">23/12  08:00</text>
+  <text x="1510" y="676" text-anchor="start" class="id">22/610</text><text x="1510" y="699" text-anchor="start" class="small">20/12/26</text><text x="1376" y="678" text-anchor="start">בינונית</text><text x="1240" y="678" text-anchor="start" class="small">ללא SLA</text><text x="1095" y="678" text-anchor="start" style="fill:#1E8A3A">טופל</text><text x="930" y="678" text-anchor="start">מרכז אשדוד</text><text x="725" y="678" text-anchor="start">מרכז אשדוד</text><text x="550" y="678" text-anchor="start">בדיקה שנתית</text><text x="330" y="678" text-anchor="start">משה ביטון</text><text x="190" y="678" text-anchor="start">21/12  09:00</text>
+  <text x="1510" y="747" text-anchor="start" class="id">22/609</text><text x="1510" y="770" text-anchor="start" class="small">19/12/26</text><text x="1376" y="749" text-anchor="start">נמוכה</text><text x="1240" y="749" text-anchor="start" class="small">ללא SLA</text><text x="1095" y="749" text-anchor="start" style="fill:#4B5563">סגור</text><text x="930" y="749" text-anchor="start">מושב דקל</text><text x="725" y="749" text-anchor="start">משק דקל</text><text x="550" y="749" text-anchor="start">עבודה</text><text x="330" y="749" text-anchor="start">דניאל כהן</text><text x="190" y="749" text-anchor="start">20/12  10:00</text>
+<text x="930" y="487" text-anchor="start" class="small">1001042 · צפון</text><text x="930" y="558" text-anchor="start" class="small">1001311 · צפון</text><text x="930" y="629" text-anchor="start" class="small">1003120 · דרום</text><text x="930" y="700" text-anchor="start" class="small">1003011 · דרום</text><text x="930" y="771" text-anchor="start" class="small">1003302 · דרום</text>
+  </g>
+  <rect x="1519" y="490" width="5" height="350" rx="2.5" fill="#EEF2FA"/><rect x="1519" y="760" width="5" height="80" rx="2.5" fill="#B2C1DD"/>
+  <text x="1508" y="914" text-anchor="start" class="small">נטענו 1,000 מתוך 3,200 קריאות</text>
+  <rect x="725" y="887" width="150" height="40" rx="8" fill="#fff" stroke="#2D52A0"/><text x="800" y="912" text-anchor="middle" class="id">טען עוד</text>
+  <text x="90" y="914" text-anchor="end" class="small">אפשר לצמצם את התוצאות באמצעות סינון</text>
+</svg>
