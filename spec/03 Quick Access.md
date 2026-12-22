@@ -30,7 +30,7 @@ The dropdown shows up to five results in each group and provides a Show all acti
 
 Site actions also include **Create service call**, which opens the wizard with that site selected.
 
-**Filter dashboard by this text** clears the current dashboard status, free-text, and field filters, selects All statuses, and applies the text through the dashboard's **Free text** filter chip. It preserves the dashboard sort.
+**Filter dashboard by this text** clears the selected lifecycle statuses, free-text, and field filters, selects All statuses, and applies the text through the dashboard's **Free text** filter chip. It preserves the dashboard sort.
 
 Typing alone never changes the dashboard.
 
@@ -65,5 +65,5 @@ Show an explicit search failure and Retry. Do not present an error as an empty r
 ## Interaction with dialogs
 
 - Opening a call or creation wizard leaves the dashboard loaded beneath the modal.
-- Closing without a saved change restores the prior dashboard position.
+- Closing without a saved change preserves the dashboard's applied filters, sort, and loaded rows. Scroll position is not persisted or restored.
 - Successful changes refresh the dashboard according to [01 Service Call Dashboard](./01%20Service%20Call%20Dashboard.md).

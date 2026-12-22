@@ -67,8 +67,8 @@
 
   <path d="M71 366h1458v42H71z" fill="#F6F8FC"/>
   <path d="M70 366h1460M70 408h1460" stroke="#E1E7F2"/>
-  <text x="1510" y="392" text-anchor="start" class="heading">קריאה</text>
-  <text x="1380" y="392" text-anchor="start" class="heading">עדיפות ↓</text>
+  <text x="1510" y="392" text-anchor="start" class="heading">קריאה ↓</text>
+  <text x="1380" y="392" text-anchor="start" class="heading">עדיפות</text>
   <text x="1240" y="392" text-anchor="start" class="heading">SLA</text>
   <text x="1095" y="392" text-anchor="start" class="heading">סטטוס</text>
   <text x="930" y="392" text-anchor="start" class="heading">אתר</text>

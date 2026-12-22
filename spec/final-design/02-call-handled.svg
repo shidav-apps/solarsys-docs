@@ -169,12 +169,12 @@
     <text x="1230" y="570" text-anchor="start" class="lbl">SLA</text>
     <rect x="910" y="578" width="300" height="36" rx="8" class="ro"/>
     <circle cx="1192" cy="596" r="4" fill="#8A5A00"/>
-    <text x="1180" y="601" text-anchor="start" style="fill:#8A5A00">נותרו 4 שעות · יעד: 8.12.2026 09:00</text>
+    <text x="1180" y="601" text-anchor="start" style="fill:#8A5A00">נותרו 4 שעות · יעד: 08/12/2026 09:00</text>
 
     <!-- execution details (editable in Handled; scheduling shown read-only) -->
     <rect x="480" y="645" width="1000" height="180" rx="12" class="box"/>
     <text x="1450" y="676" text-anchor="start" class="h2" style="font-size:15px">פרטי ביצוע</text>
-    <text x="1450" y="700" text-anchor="start" class="sm">פרטי שיבוץ: 8 בדצמבר 2026 · 09:30 · טכנאי: משה ביטון</text>
+    <text x="1450" y="700" text-anchor="start" class="sm">פרטי שיבוץ: 08/12/2026 09:30 · טכנאי: משה ביטון</text>
     <text x="1450" y="722" text-anchor="start" class="lbl">תיאור ביצוע </text>
     <rect x="500" y="730" width="950" height="70" rx="8" class="inp"/>
     <text x="1428" y="759" text-anchor="start">הוחלף נתיך שרוף וחודש חיבור במחרוזת 7. הממיר חזר לפעילות תקינה.</text>

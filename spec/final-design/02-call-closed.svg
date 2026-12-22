@@ -116,7 +116,7 @@
     <text x="420" y="474" text-anchor="start" class="h2">פרטי שיבוץ </text>
     <line x1="120" y1="486" x2="450" y2="486" stroke="#EEF2FA"/>
     <text x="420" y="510" text-anchor="start" class="lbl">תאריך ושעה</text>
-    <text x="420" y="532" text-anchor="start">8 בדצמבר 2026 · 09:30</text>
+    <text x="420" y="532" text-anchor="start">08/12/2026 09:30</text>
     <text x="420" y="562" text-anchor="start" class="lbl">טכנאי</text>
     <text x="420" y="584" text-anchor="start">משה ביטון</text>
 
@@ -163,7 +163,7 @@
     <text x="1230" y="570" text-anchor="start" class="lbl">SLA </text>
     <rect x="910" y="578" width="300" height="36" rx="8" class="ro"/>
     <circle cx="1192" cy="596" r="4" fill="#1E8A3A"/>
-    <text x="1180" y="601" text-anchor="start" style="fill:#1E8A3A">יעד: 8.12.2026 09:00 · נסגר בתוך היעד</text>
+    <text x="1180" y="601" text-anchor="start" style="fill:#1E8A3A">יעד: 08/12/2026 09:00 · נסגר בתוך היעד</text>
 
     <!-- execution details (read-only) -->
     <rect x="480" y="645" width="1000" height="200" rx="12" class="box"/>
@@ -171,7 +171,7 @@
     <text x="1450" y="716" text-anchor="start" class="lbl">תיאור ביצוע </text>
     <rect x="500" y="726" width="950" height="60" rx="8" class="ro"/>
     <text x="1428" y="755" text-anchor="start">הוחלף נתיך שרוף וחודש חיבור במחרוזת 7. הממיר חזר לפעילות תקינה.</text>
-    <text x="1428" y="818" text-anchor="start" class="sm">נסגר על ידי: דנה לוי · 8 בדצמבר 2026, 11:45</text>
+    <text x="1428" y="818" text-anchor="start" class="sm">נסגר על ידי: דנה לוי · 08/12/2026 11:45</text>
 
     <!-- recent activity -->
     <rect x="120" y="870" width="1360" height="52" rx="12" class="box"/>

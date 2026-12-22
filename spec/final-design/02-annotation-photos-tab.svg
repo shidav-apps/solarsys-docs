@@ -22,13 +22,13 @@
     <rect x="340" y="250" width="1520" height="640" rx="12" fill="#F8FAFD" stroke="#E1E7F2"/>
     <text x="1825" y="292" text-anchor="start" class="h2">תמונות בקריאה</text><text x="1825" y="315" text-anchor="start" class="sm">3 תמונות</text>
     <rect x="380" y="340" width="1440" height="96" rx="10" fill="#fff" stroke="#7F97CF" stroke-dasharray="7 5"/>
-    <text x="1100" y="374" text-anchor="middle" style="font-size:24px;fill:#2D52A0">⇧</text><text x="1100" y="402" text-anchor="middle" class="btn">גררו תמונות לכאן או בחרו קבצים</text><text x="1100" y="424" text-anchor="middle" class="sm">JPG / PNG · בחירה מרובה</text>
+    <text x="1100" y="374" text-anchor="middle" style="font-size:24px;fill:#2D52A0">⇧</text><text x="1100" y="402" text-anchor="middle" class="btn">גררו תמונות לכאן או בחרו קבצים</text><text x="1100" y="424" text-anchor="middle" class="sm">JPG / PNG · עד 10 תמונות · עד 25 MB לקובץ</text>
     <rect x="1540" y="470" width="280" height="185" rx="10" fill="url(#p1)"/><path d="M1565 626l78-88 62 52 48-43 47 79z" fill="#DCE8D8" opacity=".8"/>
     <rect x="1220" y="470" width="280" height="185" rx="10" fill="url(#p2)"/><circle cx="1395" cy="530" r="32" fill="#F7E5A3"/><path d="M1245 628l88-90 52 54 43-37 52 73z" fill="#DDEAF5" opacity=".8"/>
     <rect x="900" y="470" width="280" height="185" rx="10" fill="#E8EDF5"/><path d="M925 628l80-95 56 50 47-54 52 99z" fill="#95A9C6"/><circle cx="1115" cy="518" r="22" fill="#F5C45A"/>
-    <text x="1800" y="684" text-anchor="start" class="btn">ממיר 3 — שגיאה 021</text><text x="1800" y="706" text-anchor="start" class="sm">ליאל כהן · היום 10:34</text>
-    <text x="1480" y="684" text-anchor="start">לוח הממיר לאחר איפוס</text><text x="1480" y="706" text-anchor="start" class="sm">משה ביטון · היום 11:02</text>
-    <text x="1160" y="684" text-anchor="start" style="fill:#69758A">ללא כיתוב</text><text x="1160" y="706" text-anchor="start" class="sm">משה ביטון · היום 11:05</text>
+    <text x="1800" y="684" text-anchor="start" class="btn">ממיר 3 — שגיאה 021</text><text x="1800" y="706" text-anchor="start" class="sm">ליאל כהן · 22/12/2026 10:34</text>
+    <text x="1480" y="684" text-anchor="start">לוח הממיר לאחר איפוס</text><text x="1480" y="706" text-anchor="start" class="sm">משה ביטון · 22/12/2026 11:02</text>
+    <text x="1160" y="684" text-anchor="start" style="fill:#69758A">ללא כיתוב</text><text x="1160" y="706" text-anchor="start" class="sm">משה ביטון · 22/12/2026 11:05</text>
     <rect x="380" y="760" width="1440" height="76" rx="10" fill="#FFF6E0" stroke="#E7C768"/><text x="1795" y="790" text-anchor="start" class="btn" style="fill:#8A5A00">panel-closeup.png · העלאה נכשלה</text><text x="1795" y="814" text-anchor="start" class="sm">לא ניתן היה לשמור את הקובץ.</text>
     <rect x="405" y="779" width="105" height="38" rx="8" fill="#fff" stroke="#C9D3E8"/><text x="457" y="803" text-anchor="middle" class="btn">ניסיון חוזר</text>
     <rect x="300" y="80" width="1600" height="850" rx="14" fill="none" stroke="#D6DEEF"/>

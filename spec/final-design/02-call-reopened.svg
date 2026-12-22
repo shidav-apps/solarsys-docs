@@ -114,7 +114,7 @@
     <text x="420" y="474" text-anchor="start" class="h2">פרטי שיבוץ </text>
     <line x1="120" y1="486" x2="450" y2="486" stroke="#EEF2FA"/>
     <text x="420" y="510" text-anchor="start" class="lbl">תאריך ושעה</text>
-    <text x="420" y="532" text-anchor="start">8 בדצמבר 2026 · 09:30</text>
+    <text x="420" y="532" text-anchor="start">08/12/2026 09:30</text>
     <text x="420" y="562" text-anchor="start" class="lbl">טכנאי</text>
     <text x="420" y="584" text-anchor="start">משה ביטון</text>
 
@@ -161,7 +161,7 @@
     <text x="1230" y="570" text-anchor="start" class="lbl">SLA </text>
     <rect x="910" y="578" width="300" height="36" rx="8" class="ro"/>
     <circle cx="1192" cy="596" r="4" fill="#4B5563"/>
-    <text x="1180" y="601" text-anchor="start" style="fill:#4B5563">יעד: 8.12.2026 09:00</text>
+    <text x="1180" y="601" text-anchor="start" style="fill:#4B5563">יעד: 08/12/2026 09:00</text>
 
     <!-- execution details (read-only) + linked follow-up call -->
     <rect x="480" y="645" width="1000" height="200" rx="12" class="box"/>

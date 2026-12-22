@@ -116,7 +116,7 @@
     <!-- search field (focused: primary border + focus ring) -->
     <rect x="192" y="228" width="1216" height="50" rx="10" fill="none" stroke="#D6DEEF" stroke-width="3"/>
     <rect x="195" y="231" width="1210" height="44" rx="8" fill="#FFFFFF" stroke="#2D52A0"/>
-    <text x="1385" y="258" text-anchor="start" class="sm" style="fill:#8C9BB8">חיפוש לפי שם אתר, קוד, כתובת, לקוח או טלפון איש קשר…</text>
+    <text x="1385" y="258" text-anchor="start" class="sm" style="fill:#8C9BB8">חיפוש לפי אתר, קוד, כתובת, לקוח, איש קשר או טלפון…</text>
     <text x="213" y="259" text-anchor="start" class="ph">⌕</text>
 
     <!-- results table -->
@@ -138,8 +138,8 @@
     <text x="840" y="366" text-anchor="start">מגה אנרגיה בע״מ</text>
     <text x="590" y="366" text-anchor="start">דרום</text>
     <text x="440" y="366" text-anchor="start">מלא · 48 שעות</text>
-    <rect x="215" y="350" width="100" height="38" rx="8" fill="#2D52A0"/>
-    <text x="265" y="374" text-anchor="middle" class="btn" style="fill:#fff">בחירה</text>
+    <circle cx="265" cy="369" r="11" fill="#2D52A0"/>
+    <path d="M259 369l4 4 8-9" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     <line x1="195" y1="401" x2="1405" y2="401" stroke="#EEF2FA"/>
     <!-- row 2 -->
     <text x="1380" y="431" text-anchor="start" class="num">0877</text>
@@ -148,8 +148,6 @@
     <text x="840" y="431" text-anchor="start">שדות ירוקים בע״מ</text>
     <text x="590" y="431" text-anchor="start">צפון</text>
     <text x="440" y="431" text-anchor="start">בסיסי · 72 שעות</text>
-    <rect x="215" y="415" width="100" height="38" rx="8" fill="#FFFFFF" stroke="#E1E7F2"/>
-    <text x="265" y="439" text-anchor="middle" class="btn" style="fill:#4A4A4A">בחירה</text>
     <line x1="195" y1="466" x2="1405" y2="466" stroke="#EEF2FA"/>
     <!-- row 3 -->
     <text x="1380" y="496" text-anchor="start" class="num">1310</text>
@@ -158,8 +156,6 @@
     <text x="840" y="496" text-anchor="start">אחזקות הנמל</text>
     <text x="590" y="496" text-anchor="start">מרכז</text>
     <text x="440" y="496" text-anchor="start" class="sm" style="fill:#8C9BB8;font-style:italic">ללא חוזה</text>
-    <rect x="215" y="480" width="100" height="38" rx="8" fill="#FFFFFF" stroke="#E1E7F2"/>
-    <text x="265" y="504" text-anchor="middle" class="btn" style="fill:#4A4A4A">בחירה</text>
     <line x1="195" y1="531" x2="1405" y2="531" stroke="#EEF2FA"/>
     <!-- row 4 -->
     <text x="1380" y="561" text-anchor="start" class="num">0051</text>
@@ -168,16 +164,23 @@
     <text x="840" y="561" text-anchor="start">מגה אנרגיה בע״מ</text>
     <text x="590" y="561" text-anchor="start">דרום</text>
     <text x="440" y="561" text-anchor="start">מלא · 24 שעות</text>
-    <rect x="215" y="545" width="100" height="38" rx="8" fill="#FFFFFF" stroke="#E1E7F2"/>
-    <text x="265" y="569" text-anchor="middle" class="btn" style="fill:#4A4A4A">בחירה</text>
+
+    <!-- selected site -->
+    <rect x="195" y="620" width="1210" height="130" rx="10" fill="#F8FAFD" stroke="#C9D3E8"/>
+    <text x="1380" y="650" text-anchor="start" class="h2">האתר שנבחר</text>
+    <text x="1380" y="680" text-anchor="start" class="bold">גבים — שדה א׳ · 1042</text>
+    <text x="1380" y="705" text-anchor="start">מגה אנרגיה בע״מ · דרום · כביש 232, גבים</text>
+    <text x="1380" y="730" text-anchor="start" class="sm">אנשי קשר: יוסי פרץ · 052-1234567　|　רונית כהן · 054-7654321</text>
 
     <!-- warning -->
-    <rect x="195" y="630" width="1210" height="36" rx="8" fill="#FFF9EA" stroke="#FBDD8A"/>
-    <text x="1385" y="653" text-anchor="start" class="sm" style="fill:#8A5A00">⚠ לא ניתן לשנות את האתר לאחר יצירת הקריאה.</text>
+    <rect x="195" y="766" width="1210" height="36" rx="8" fill="#FFF9EA" stroke="#FBDD8A"/>
+    <text x="1385" y="789" text-anchor="start" class="sm" style="fill:#8A5A00">⚠ לא ניתן לשנות את האתר לאחר יצירת הקריאה.</text>
 
     <!-- footer -->
     <line x1="170" y1="820" x2="1430" y2="820" stroke="#E1E7F2"/>
     <rect x="195" y="836" width="110" height="40" rx="8" fill="#FFFFFF" stroke="#E1E7F2"/>
     <text x="250" y="861" text-anchor="middle" class="btn" style="fill:#4A4A4A">ביטול</text>
+    <rect x="1240" y="836" width="165" height="40" rx="8" fill="#2D52A0"/>
+    <text x="1322" y="861" text-anchor="middle" class="btn" style="fill:#fff">הבא</text>
   </g>
 </svg>
