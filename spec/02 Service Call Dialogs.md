@@ -56,7 +56,25 @@ Required fields are Call type, Diagnosis, Call description, and Next status. Cus
 
 ![Create validation](./final-design/02-call-create-validation.svg)
 
-## Shared call information
+## Call dialog tabs
+
+The call dialog has three tabs in this order: Call details, Photos, and Activity.
+
+### Call details tab
+
+![Call details tab](./final-design/02-call-awaiting.svg)
+
+![Annotated call-details layout](./final-design/02-annotation-call-dialog.svg)
+
+Call details is the primary tab when a call opens. It contains the lifecycle stepper and actions, the fixed site/contact context, the regular call fields, and any fields added by the current lifecycle state.
+
+- Regular form changes are staged locally and persist through **Save changes**. Closing with unsaved form changes opens the discard confirmation.
+- Awaiting, Scheduling, and Handled expose the fields allowed in that state. Closed and Reopened render the same information using read-only controls.
+- Scheduling fields and execution description occupy fixed sections below the regular call fields when they apply.
+- Photos are not edited inline in Call details; the tab can show only the photo count.
+- The compact recent-activity area shows the latest audit entries and links to the complete Activity tab.
+
+#### Shared call information
 
 - **Site** is locked after creation.
 - **Site contacts** are read-only and sourced from the site record.
@@ -65,17 +83,27 @@ Required fields are Call type, Diagnosis, Call description, and Next status. Cus
 - **Billable** is calculated by the server, read-only, and shown in the header area of every edit/view dialog. It has no editing or billing workflow in this module.
 - Call type, diagnosis, customer report, call description, priority, and shared photos stay in the same positions and remain editable in all non-terminal states.
 - Photos are one shared collection; there are no categories or separate before/after collections. Each photo can have an optional caption.
-- Tabs provide Call details, Photos, and Activity. Activity contains only the audit trail of the current service call, not the site's other calls.
 
 ### Photos tab
 
-![Annotated Photos tab](./final-design/02-annotation-photos-tab.svg)
+![Photos tab](./final-design/02-call-photos-tab.svg)
+
+![Annotated Photos-tab layout](./final-design/02-annotation-photos-tab.svg)
 
 - Photos are available only after the call has been created.
+- The tab shows the upload area first, followed by a responsive gallery of thumbnails.
+- Every thumbnail shows the optional caption, uploader, and upload time. A photo without a caption displays **No caption**.
 - Dragging files onto the upload area or selecting **Browse** uploads one or more JPG/PNG images.
 - Each file has independent upload progress. A failed file remains visible with its error and a Retry action; successful files are not rolled back because another file failed.
 - Uploads persist immediately. Closing the dialog after a successful upload does not remove the photo.
-- Selecting a thumbnail opens a dedicated photo modal above the call dialog. Caption editing and deletion are never shown as an inline selection/details pane in the Photos tab.
+- Selecting a thumbnail opens the photo modal. The Photos tab itself never displays an inline selection/details pane.
+- The gallery updates immediately after a successful upload, caption change, or deletion.
+- Upload controls are hidden in Closed and Reopened; their gallery remains available for viewing.
+
+### Photo modal
+
+![Annotated photo-modal layout](./final-design/02-annotation-photo-edit-modal.svg)
+
 - The photo modal contains the large preview, optional caption, uploader, upload time, and **Delete photo** action. Closing it returns to the unchanged Photos tab.
 - Changing the caption in the modal persists immediately when the field loses focus or Enter is pressed. While saving, the modal shows a saving state; an error keeps the edited text and offers Retry.
 - **Delete photo** in the modal opens a confirmation naming the photo. Confirming deletes it immediately, closes the photo modal, removes its thumbnail, and records the deletion in Activity.

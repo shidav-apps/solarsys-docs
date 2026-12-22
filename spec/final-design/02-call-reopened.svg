@@ -101,7 +101,7 @@
 
     <!-- side column: site -->
     <rect x="120" y="235" width="330" height="190" rx="12" class="box"/>
-    <text x="420" y="264" text-anchor="start" class="h2">האתר  🔒</text>
+    <text x="420" y="264" text-anchor="start" class="h2">האתר</text>
     <line x1="120" y1="276" x2="450" y2="276" stroke="#EEF2FA"/>
     <text x="420" y="300" text-anchor="start" class="bold">גבים — שדה א׳</text>
     <text x="420" y="320" text-anchor="start" class="sm">1042 · דרום · כביש 232, גבים</text>
@@ -111,7 +111,7 @@
 
     <!-- side column: scheduling details (read-only) -->
     <rect x="120" y="445" width="330" height="160" rx="12" class="box"/>
-    <text x="420" y="474" text-anchor="start" class="h2">פרטי שיבוץ  🔒</text>
+    <text x="420" y="474" text-anchor="start" class="h2">פרטי שיבוץ </text>
     <line x1="120" y1="486" x2="450" y2="486" stroke="#EEF2FA"/>
     <text x="420" y="510" text-anchor="start" class="lbl">תאריך ושעה</text>
     <text x="420" y="532" text-anchor="start">8 בדצמבר 2026 · 09:30</text>
@@ -120,7 +120,7 @@
 
     <!-- side column: contacts -->
     <rect x="120" y="625" width="330" height="210" rx="12" class="box"/>
-    <text x="420" y="654" text-anchor="start" class="h2">אנשי קשר באתר  🔒</text>
+    <text x="420" y="654" text-anchor="start" class="h2">אנשי קשר באתר</text>
     <line x1="120" y1="666" x2="450" y2="666" stroke="#EEF2FA"/>
     <text x="420" y="690" text-anchor="start">יוסי פרץ · מנהל אתר</text>
     <rect x="150" y="674" width="64" height="22" rx="11" fill="#FEF1CC"/>
@@ -132,7 +132,6 @@
     <text x="420" y="754" text-anchor="start" class="sm">054-7654321</text>
     <text x="420" y="782" text-anchor="start">אבי לוי · חשמלאי</text>
     <text x="420" y="800" text-anchor="start" class="sm">050-9988776</text>
-    <text x="420" y="822" text-anchor="start" class="sm" style="fill:#8C9BB8">צפייה בלבד · מנוהל בכרטיס האתר</text>
 
     <!-- main: tabs + call details (all read-only) -->
     <rect x="480" y="235" width="1000" height="382" rx="12" class="box"/>
@@ -142,32 +141,32 @@
     <text x="1160" y="267" text-anchor="middle" style="fill:#6B6B6B">תמונות (2)</text>
     <text x="1000" y="267" text-anchor="middle" style="fill:#6B6B6B">פעילות</text>
 
-    <text x="1450" y="320" text-anchor="start" class="h2" style="font-size:15px">פרטי הקריאה · צפייה בלבד</text>
-    <text x="1450" y="345" text-anchor="start" class="lbl">סוג קריאת שירות  🔒</text>
+    <text x="1450" y="320" text-anchor="start" class="h2" style="font-size:15px">פרטי הקריאה</text>
+    <text x="1450" y="345" text-anchor="start" class="lbl">סוג קריאת שירות </text>
     <rect x="1150" y="353" width="300" height="40" rx="8" class="ro"/>
     <text x="1436" y="379" text-anchor="start">תקלה</text>
-    <text x="1120" y="345" text-anchor="start" class="lbl">אבחנה  🔒</text>
+    <text x="1120" y="345" text-anchor="start" class="lbl">אבחנה </text>
     <rect x="820" y="353" width="300" height="40" rx="8" class="ro"/>
     <text x="1106" y="379" text-anchor="start">תקלה בממיר — אין ייצור</text>
-    <text x="790" y="345" text-anchor="start" class="lbl">דיווח לקוח (אופציונלי)  🔒</text>
+    <text x="790" y="345" text-anchor="start" class="lbl">דיווח לקוח (אופציונלי) </text>
     <rect x="500" y="353" width="290" height="40" rx="8" class="ro"/>
     <text x="776" y="379" text-anchor="start">המערכת הפסיקה לייצר</text>
-    <text x="1450" y="420" text-anchor="start" class="lbl">תיאור הקריאה  🔒</text>
+    <text x="1450" y="420" text-anchor="start" class="lbl">תיאור הקריאה </text>
     <rect x="500" y="430" width="950" height="105" rx="8" class="ro"/>
     <text x="1428" y="458" text-anchor="start">יש לבדוק חיווט במחרוזות 7–9 ולהחליף נתיך במקרה הצורך.</text>
-    <text x="1450" y="570" text-anchor="start" class="lbl">עדיפות  🔒</text>
+    <text x="1450" y="570" text-anchor="start" class="lbl">עדיפות </text>
     <rect x="1270" y="578" width="180" height="36" rx="8" class="ro"/>
     <rect x="1432" y="589" width="3" height="13" rx="1.5" fill="#E0A100"/>
     <text x="1424" y="601" text-anchor="start">גבוהה</text>
-    <text x="1230" y="570" text-anchor="start" class="lbl">SLA  🔒</text>
+    <text x="1230" y="570" text-anchor="start" class="lbl">SLA </text>
     <rect x="910" y="578" width="300" height="36" rx="8" class="ro"/>
     <circle cx="1192" cy="596" r="4" fill="#4B5563"/>
     <text x="1180" y="601" text-anchor="start" style="fill:#4B5563">יעד: 8.12.2026 09:00</text>
 
     <!-- execution details (read-only) + linked follow-up call -->
     <rect x="480" y="645" width="1000" height="200" rx="12" class="box"/>
-    <text x="1450" y="678" text-anchor="start" class="h2" style="font-size:15px">פרטי ביצוע · צפייה בלבד</text>
-    <text x="1450" y="716" text-anchor="start" class="lbl">תיאור ביצוע  🔒</text>
+    <text x="1450" y="678" text-anchor="start" class="h2" style="font-size:15px">פרטי ביצוע</text>
+    <text x="1450" y="716" text-anchor="start" class="lbl">תיאור ביצוע </text>
     <rect x="500" y="726" width="950" height="60" rx="8" class="ro"/>
     <text x="1428" y="755" text-anchor="start">הוחלף נתיך שרוף וחודש חיבור במחרוזת 7. הממיר חזר לפעילות תקינה.</text>
     <rect x="500" y="795" width="950" height="38" rx="8" class="hl"/>

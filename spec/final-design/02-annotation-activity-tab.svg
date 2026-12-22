@@ -9,7 +9,7 @@
   </defs>
   <rect width="2200" height="1000" fill="#F0EAF7"/>
   <text x="30" y="46" style="font-size:28px;font-weight:700;fill:#4B168C">Activity tab — annotated layout</text>
-  <text x="30" y="72" style="font-size:14px;fill:#6B3D94">Read-only, newest-first audit trail for this service call only</text>
+  <text x="30" y="72" style="font-size:14px;fill:#6B3D94">Purple callouts are documentation annotations, not application UI</text>
 
   <g direction="rtl">
     <rect x="300" y="80" width="1600" height="850" rx="14" fill="#fff" filter="url(#shadow)"/>
@@ -27,7 +27,7 @@
 
     <rect x="340" y="250" width="1520" height="640" rx="12" fill="#F8FAFD" stroke="#E1E7F2"/>
     <text x="1825" y="288" text-anchor="start" class="h2">פעילות בקריאה</text>
-    <text x="1825" y="311" text-anchor="start" class="sm">הפעילות האחרונה מוצגת ראשונה · לקריאה זו בלבד</text>
+    <text x="1825" y="311" text-anchor="start" class="sm">6 רשומות</text>
 
     <text x="1800" y="355" text-anchor="start" class="lbl">היום · 22 בדצמבר 2026</text>
     <line x1="410" y1="369" x2="1785" y2="369" stroke="#E1E7F2"/>

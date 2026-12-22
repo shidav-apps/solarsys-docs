@@ -103,7 +103,6 @@
     <rect x="170" y="60" width="1260" height="870" rx="14" fill="#FFFFFF" filter="url(#sh)"/>
     <rect x="170" y="60" width="1260" height="870" rx="14" fill="none" stroke="#D6DEEF"/>
     <text x="1400" y="96" text-anchor="start" class="h1">יצירת קריאת שירות</text>
-    <text x="1400" y="118" text-anchor="start" class="sm">האתר יינעל לאחר שמירת הקריאה</text>
     <text x="198" y="100" text-anchor="middle" style="font-size:22px;fill:#6B6B6B">×</text>
     <line x1="170" y1="132" x2="1430" y2="132" stroke="#E1E7F2"/>
 
@@ -114,7 +113,7 @@
     <text x="1000" y="211" text-anchor="start" class="sm" style="fill:#2D52A0">החלפת אתר</text>
 
     <!-- service call type -->
-    <text x="1395" y="250" text-anchor="start" class="lbl">סוג קריאת שירות <tspan fill="#B42318">*</tspan> · 17 סוגים · הנפוצים תחילה</text>
+    <text x="1395" y="250" text-anchor="start" class="lbl">סוג קריאת שירות <tspan fill="#B42318">*</tspan></text>
     <rect x="1250" y="260" width="135" height="36" rx="8" fill="#2D52A0"/>
     <text x="1317" y="283" text-anchor="middle" class="btn" style="fill:#fff">תקלה</text>
     <rect x="1118" y="260" width="120" height="36" rx="8" fill="#FFFFFF" stroke="#E1E7F2"/>
@@ -126,7 +125,6 @@
     <rect x="650" y="260" width="196" height="36" rx="8" class="inp"/>
     <text x="834" y="283" text-anchor="start" class="sm" style="fill:#8C9BB8">כל הסוגים… חיפוש</text>
     <text x="662" y="283" text-anchor="start" class="ph">⌕</text>
-    <text x="1395" y="324" text-anchor="start" class="sm">ניקוי · החלפת ממיר · בדיקת חשמל · סריקה תרמית · הקמת תקשורת · הקמת ניטור · תביעת אחריות · סקר אתר · התקנה · העברה / פירוק · ועוד</text>
 
     <!-- diagnosis + customer report -->
     <text x="1395" y="352" text-anchor="start" class="lbl">אבחנה <tspan fill="#B42318">*</tspan></text>
@@ -140,17 +138,8 @@
 
     <!-- description -->
     <text x="1395" y="424" text-anchor="start" class="lbl">תיאור הקריאה <tspan fill="#B42318">*</tspan></text>
-    <rect x="675" y="432" width="720" height="84" rx="8" class="inp"/>
+    <rect x="675" y="432" width="720" height="180" rx="8" class="inp"/>
     <text x="1380" y="458" text-anchor="start">ממיר 3 בשורה הצפונית מציג שגיאה 021.</text>
-    <text x="1380" y="480" text-anchor="start" class="sm">מספיק מידע ראשוני שמסביר מדוע נפתחת הקריאה.</text>
-
-    <!-- info panel -->
-    <rect x="675" y="545" width="720" height="155" rx="10" fill="#F3F6FB" stroke="#C9D3E8"/>
-    <text x="1375" y="575" text-anchor="start" class="h2" style="fill:#1F3B78">את שאר הפרטים משלימים לאחר היצירה</text>
-    <text x="1375" y="603" text-anchor="start">תמונות · מועד שיבוץ · טכנאי</text>
-    <text x="1375" y="629" text-anchor="start" class="sm">עם יצירת הקריאה מחושב אוטומטית SLA לפי חוזה האתר וסוג הקריאה.</text>
-    <text x="1375" y="649" text-anchor="start" class="sm">פרטי השיבוץ אינם נדרשים כאן, גם כאשר הסטטוס הבא הוא „בשיבוץ”.</text>
-    <text x="1375" y="669" text-anchor="start" class="sm">אנשי הקשר מוצגים לקריאה בלבד. הקריאה נפתחת מיד לאחר השמירה.</text>
 
     <!-- side panel: site -->
     <rect x="195" y="190" width="300" height="252" rx="12" class="box"/>
@@ -162,7 +151,6 @@
     <text x="470" y="330" text-anchor="start">חוזה: מלא · זמן תגובה 48 שעות</text>
     <text x="470" y="354" text-anchor="start">הספק: 740 קילוואט · 12 ממירים</text>
     <text x="470" y="378" text-anchor="start">מנהל אתר: יוסי פרץ</text>
-    <text x="470" y="418" text-anchor="start" class="sm">🔒 האתר יינעל לאחר היצירה</text>
 
     <!-- side panel: next status and priority -->
     <rect x="195" y="545" width="300" height="200" rx="12" class="hl"/>
@@ -171,7 +159,7 @@
     <rect x="215" y="608" width="260" height="38" rx="8" class="inp"/>
     <text x="460" y="632" text-anchor="start">בשיבוץ</text>
     <text x="228" y="632" text-anchor="start" class="ph">▾</text>
-    <text x="470" y="672" text-anchor="start" class="lbl">עדיפות · ברירת מחדל בינונית</text>
+    <text x="470" y="672" text-anchor="start" class="lbl">עדיפות</text>
     <rect x="215" y="682" width="260" height="38" rx="8" class="inp"/>
     <text x="460" y="706" text-anchor="start">בינונית</text>
     <text x="228" y="706" text-anchor="start" class="ph">▾</text>

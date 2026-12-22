@@ -40,7 +40,6 @@
   <path d="M70 203h1460" stroke="#E1E7F2"/>
 
   <text x="1510" y="236" text-anchor="start" class="small">סינון לפי</text>
-  <text x="90" y="258" text-anchor="end" class="small">8 קריאות מתאימות</text>
   <text x="210" y="258" text-anchor="middle" class="active">נקה הכל</text>
 
   <rect x="1250" y="216" width="180" height="36" rx="18" fill="#EAF0FB" stroke="#B8C6E2"/>
@@ -104,5 +103,5 @@
   <text x="550" y="513" text-anchor="start">תחזוקה</text>
   <text x="330" y="513" text-anchor="start">דניאל כהן</text>
   <text x="190" y="513" text-anchor="start">23/12 08:00</text>
-  <text x="1508" y="610" text-anchor="start" class="small">נטענו 8 מתוך 8 קריאות</text>
+  <text x="1508" y="610" text-anchor="start" class="small">מוצגות 8 מתוך 8 קריאות</text>
 </svg>

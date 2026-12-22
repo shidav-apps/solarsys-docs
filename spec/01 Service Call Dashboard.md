@@ -89,7 +89,7 @@ Controls follow roughly the grid-column order. The Filter Bar starts at one row 
 - With multiple selected values, the chip shows as many complete value names as fit. When values remain, the **+N** suffix is included within the 30-character budget, where N is the number of additional selected values.
 - Remove is a separate icon with a fixed position at the physical left edge of every active chip. It never participates in the RTL label or changes sides when the label contains numbers or Latin text.
 - Chip summaries never change the applied filter. Opening the chip always shows every selected value.
-- The result count and **Clear all** remain visible when the bar wraps.
+- **Clear all** remains visible when the bar wraps. The Filter Bar does not repeat the result count.
 
 ![Filter Bar wrapping and chip summaries](./final-design/01-dashboard-filter-bar-wrapping.svg)
 
@@ -169,7 +169,7 @@ Filtering and sorting run on the server across the complete accessible dataset.
 
 - Each query returns up to 1,000 rows.
 - **Load more** appends the next batch only when more matches exist.
-- The UI shows loaded count and total matching count.
+- The grid footer shows **Showing X of Y calls**, where X is the loaded count and Y is the total matching count.
 - A filter or sort change starts a fresh query and scrolls the grid to the top.
 - Only the latest query may update results; late responses from earlier queries are ignored.
 - A Load more failure keeps the rows already loaded and offers Retry.
