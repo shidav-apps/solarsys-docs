@@ -181,11 +181,11 @@
   <rect x="500" y="330" width="600" height="300" rx="14" fill="#fff" stroke="#E1E7F2" filter="url(#sh)"/>
   <circle cx="1035" cy="395" r="24" fill="#FDE7E5"/>
   <text x="1035" y="404" text-anchor="middle" style="font-size:24px;font-weight:700;fill:#B42318">!</text>
-  <text x="1045" y="452" text-anchor="start" class="h1">לצאת בלי לשמור?</text>
-  <text x="1045" y="492" text-anchor="start">השינויים שבוצעו בקריאה לא יישמרו.</text>
-  <rect x="830" y="548" width="215" height="42" rx="8" fill="#B42318"/>
-  <text x="937" y="575" text-anchor="middle" class="btn" style="fill:#fff">יציאה ללא שמירה</text>
-  <rect x="555" y="548" width="150" height="42" rx="8" fill="#fff" stroke="#C9D3E8"/>
-  <text x="630" y="575" text-anchor="middle" class="btn">ביטול</text>
+  <text x="1045" y="452" text-anchor="start" class="h1">לבטל את השינויים ולצאת?</text>
+  <text x="1045" y="492" text-anchor="start">כל השינויים שלא נשמרו בפרטי הקריאה יימחקו.</text>
+  <rect x="790" y="548" width="255" height="42" rx="8" fill="#B42318"/>
+  <text x="917" y="575" text-anchor="middle" class="btn" style="fill:#fff">ביטול השינויים ויציאה</text>
+  <rect x="540" y="548" width="170" height="42" rx="8" fill="#fff" stroke="#C9D3E8"/>
+  <text x="625" y="575" text-anchor="middle" class="btn">המשך עריכה</text>
 
 </svg>

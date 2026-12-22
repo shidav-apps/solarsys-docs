@@ -2,7 +2,7 @@
 
 Service calls are created, viewed, and edited in wide modal dialogs above the dashboard. The site and its contacts stay in a fixed side column; call fields stay in consistent positions throughout the lifecycle.
 
-![Annotated service-call dialog layout](./final-design/02-annotation-call-dialog.svg)
+![Annotated Call-details Edit-mode layout](./final-design/02-annotation-call-dialog.svg)
 
 Opening a call through any entry point starts a fresh request for its complete latest server state. Dashboard row data identifies the call but is not used to initialize editable fields. The modal shows a loading state until that request succeeds; a failure shows Retry and Close while leaving the dashboard state unchanged.
 
@@ -65,10 +65,15 @@ Required fields are Call type, Diagnosis, Call description, and Next status. Cus
 - Priority is the fixed list Critical (`קריטית`), High (`גבוהה`), Medium (`בינונית`), and Low (`נמוכה`), in that severity order. It defaults to Medium and can be changed before creation.
 - Back returns to site selection without losing entered data.
 - Create validates all required fields inline.
+- Site selection and entered wizard values remain local until Create succeeds; the wizard never saves a partial call.
+- Closing or cancelling a dirty wizard opens the discard confirmation. A wizard becomes dirty after a site is selected or any call-detail value changes.
+- Confirming **Cancel call and discard** closes the wizard without creating a call. **Continue editing** returns to the unchanged wizard.
 - On success, SLA is calculated and the created call opens immediately in its new state.
 - Photos are added after creation.
 
 ![Create validation](./final-design/02-call-create-validation.svg)
+
+![Discard new call confirmation](./final-design/02-call-create-discard-confirmation.svg)
 
 ## Call dialog tabs
 
@@ -78,11 +83,20 @@ The call dialog has three tabs in this order: Call details, Photos, and Activity
 
 ![Call details tab](./final-design/02-call-awaiting.svg)
 
-![Annotated call-details layout](./final-design/02-annotation-call-dialog.svg)
+![Annotated Call-details Edit-mode layout](./final-design/02-annotation-call-dialog.svg)
 
 Call details is the primary tab when a call opens. It contains the lifecycle stepper and actions, the fixed site/contact context, the regular call fields, and any fields added by the current lifecycle state.
 
-- Regular form changes are staged locally and persist through **Save changes**. Closing with unsaved form changes opens the discard confirmation.
+![Call-details Edit mode](./final-design/02-call-details-edit-mode.svg)
+
+- Every call opens in View mode. Users can move freely between tabs while in View mode.
+- In Awaiting, Scheduling, and Handled, Call details is the only tab with an **Edit** action. Closed and Reopened never expose Edit.
+- Edit mode keeps the same Call-details structure but enables every field the current state and permissions allow.
+- While Call details is in Edit mode, the Photos and Activity tabs and every lifecycle action are disabled. The user must Save or Cancel before leaving the tab or running a transition.
+- **Save changes** validates the complete Call-details tab and persists all of its staged changes atomically. Success returns to View mode and failure keeps the entered values in Edit mode with an explicit Retry path.
+- **Cancel** immediately discards every staged Call-details change and returns to View mode. It does not open a confirmation because selecting Cancel is itself the deliberate discard action.
+- Save is the visually dominant primary action. Cancel uses a distinct secondary treatment and is separated from Save by enough space to prevent confusion or accidental selection.
+- Closing the dialog while Edit mode is dirty opens the discard confirmation. Closing while View mode is active, or while Edit mode contains no changes, requires no discard confirmation.
 - Awaiting, Scheduling, and Handled expose the fields allowed in that state. Closed and Reopened render the same information using read-only controls.
 - Scheduling fields and execution description occupy fixed sections below the regular call fields when they apply.
 - Photos are not edited inline in Call details; the tab can show only the photo count.
@@ -107,6 +121,7 @@ Call details is the primary tab when a call opens. It contains the lifecycle ste
 ![Annotated Photos-tab layout](./final-design/02-annotation-photos-tab.svg)
 
 - Photos are available only after the call has been created.
+- The Photos tab has no View/Edit mode and no tab-level Save or Cancel actions. Its explicit upload, caption, and deletion operations retain the immediate-persistence behavior below.
 - The tab shows the upload area first, followed by a responsive gallery of thumbnails.
 - Every thumbnail shows the optional caption, uploader, and upload time. A photo without a caption displays **No caption**.
 - A call can contain at most 10 photos. Dragging files onto the upload area or selecting **Browse** accepts one or more JPG/PNG images.
@@ -135,6 +150,7 @@ Call details is the primary tab when a call opens. It contains the lifecycle ste
 ![Annotated Activity tab](./final-design/02-annotation-activity-tab.svg)
 
 - Activity is a read-only, newest-first audit trail for the current service call.
+- Activity never exposes an Edit action.
 - Each entry shows timestamp, actor or System, action, and relevant before/after values.
 - It includes creation, field edits, status transitions, scheduling changes, photo uploads/deletions/caption changes, and linked follow-up creation.
 - Site history and other calls never appear in this tab.
@@ -144,7 +160,7 @@ Call details is the primary tab when a call opens. It contains the lifecycle ste
 
 ![Awaiting call](./final-design/02-call-awaiting.svg)
 
-All regular call fields except site and SLA are editable. Actions:
+All regular call fields except site and SLA can be enabled through Call-details Edit mode. In View mode, lifecycle actions are:
 
 - **Move to Scheduling**.
 - **Another Awaiting status**.
@@ -161,11 +177,11 @@ Scheduling adds:
 - Assigned technician.
 - Execution description.
 
-Date/time, technician, and execution description remain editable while Scheduling. The technician performs the work while the call is still Scheduling and records the execution description. Scheduled date, scheduled time, technician, and a non-empty execution description are all required before the call can move to Handled.
+Date/time, technician, and execution description can be enabled through Call-details Edit mode while Scheduling. The technician performs the work while the call is still Scheduling and records the execution description. Scheduled date, scheduled time, technician, and a non-empty execution description are all required before the call can move to Handled.
 
 The scheduling controls display and accept local date/time in the browser's current timezone. The client converts the selected instant to UTC for persistence. SLA targets and Activity timestamps are also stored in UTC and displayed in the browser timezone.
 
-Actions:
+In View mode, lifecycle actions are:
 
 - **Move to Handled**, enabled only when scheduled date, scheduled time, technician, and execution description are valid.
 - **Return to Awaiting**, which requires confirmation because it deletes the scheduled date, scheduled time, technician, and execution description.
@@ -176,9 +192,9 @@ Actions:
 
 ![Handled call](./final-design/02-call-handled.svg)
 
-Scheduling details are read-only. Execution description, regular call details, priority, and photos remain editable.
+Scheduling details are read-only. Execution description, regular call details, and priority can be enabled through Call-details Edit mode. Photo operations remain independently available in the Photos tab.
 
-Actions:
+In View mode, lifecycle actions are:
 
 - **Close** makes the call terminal.
 - **Reopen** runs one atomic server operation: the original call becomes terminal Reopened and a linked follow-up call is created in Scheduling. If either part fails, neither call is changed.
@@ -199,9 +215,10 @@ Reopened is terminal and fully read-only. A prominent link opens its Scheduling 
 
 ## Closing and errors
 
-- Closing a dirty dialog opens a discard confirmation.
+- Closing a dirty Call-details Edit mode opens a discard confirmation.
 - Confirming discards changes and returns to the unchanged dashboard.
-- Cancel keeps the dialog open.
+- Cancel in the discard confirmation keeps the dialog open in Edit mode with its staged values.
+- Cancel in the Call-details action area discards staged values immediately and returns to View mode.
 - Save and transition failures keep entered values, show the error beside the action area, and allow Retry.
 - Duplicate submissions are disabled while a request is running.
 - Concurrent updates use **last successful write wins**. A write is not rejected because another user changed the call after it was opened; this release has no version-conflict or merge UI.
